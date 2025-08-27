@@ -1,0 +1,25 @@
+<div class="main-container">
+  <div class="sidebar">
+    <div class="logo">ELMS Admin</div>
+    <ul class="nav-links">
+      <li>
+        <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      </li>
+      <li>
+        <a routerLink="/employee" routerLinkActive="active">Employees</a>
+      </li>
+      <li>
+        <a routerLink="/leaves" routerLinkActive="active">Leave Management</a>
+      </li>
+      </ul>
+      <li>
+        <a (click)="logoff()"  class="btn btn-outline-light btn-sm">
+            <i class="fas fa-sign-out-alt me-2"></i>Logout
+        </a>
+      </li>
+  </div>
+
+  <div class="content-area">
+    <router-outlet></router-outlet>
+  </div>
+</div>

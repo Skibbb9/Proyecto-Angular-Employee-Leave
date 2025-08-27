@@ -1,0 +1,39 @@
+/* Card size + rounding */
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 1rem;
+}
+
+/* Header gradient like your mock */
+.gradient-header {
+  background: linear-gradient(135deg, #6a5be2 0%, #5b6be6 50%, #4f46e5 100%);
+  border-top-left-radius: 1rem !important;
+  border-top-right-radius: 1rem !important;
+}
+
+/* Nicer inputs with Bootstrap focus ring */
+.form-control {
+  border-radius: 0.65rem;
+  border-color: #e7e7e9;
+}
+.form-control:focus {
+  border-color: #6a5be2;
+  box-shadow: 0 0 0 .2rem rgba(106, 91, 226, .15);
+}
+
+/* Gradient primary button */
+.btn-gradient {
+  --start: #6a5be2;
+  --end: #5b8cff;
+  background-image: linear-gradient(135deg, var(--start), var(--end));
+  color: #fff;
+  border: 0;
+  border-radius: 0.75rem;
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+  box-shadow: 0 8px 22px rgba(91, 140, 255, .25);
+  transition: transform .06s ease, filter .2s ease;
+}
+.btn-gradient:hover { filter: brightness(1.03); }
+.btn-gradient:active { transform: translateY(1px); }

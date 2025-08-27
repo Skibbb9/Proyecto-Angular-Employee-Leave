@@ -1,0 +1,39 @@
+/* Área de contenido */
+.employees-page {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f4f7 100%);
+  min-height: 100%;
+}
+
+/* Tarjeta/tabla */
+.table-card { border-radius: 1rem; }
+
+/* Botón degradado “Add Employee” */
+.btn-gradient {
+  --start: #6a5be2;
+  --end: #5b8cff;
+  background-image: linear-gradient(135deg, var(--start), var(--end));
+  color: #fff;
+  border: 0;
+  border-radius: .75rem;
+  padding: .6rem 1rem;
+  font-weight: 600;
+  box-shadow: 0 8px 22px rgba(91,140,255,.25);
+}
+.btn-gradient:hover { filter: brightness(1.03); }
+
+/* Puntos de acción */
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.dot-info { background: #0dcaf0; }
+.dot-warning { background: #ffc107; }
+.dot-danger { background: #dc3545; }
+
+/* Mesa más “card-like” */
+.table-responsive {
+  box-shadow: 0 10px 24px rgba(0,0,0,.06);
+  background: #fff;
+}
